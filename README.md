@@ -1,4 +1,4 @@
-# RevIP
+# RevIP - ReverseIP
 
 > The more silent you are, the more you can hear.
 
@@ -123,10 +123,6 @@ RevIP applies time limits to sources so a stalled provider does not keep a run o
 - Configuration files contain API keys in plain text. `0600` restricts access for other local users, but not root.
 - RevIP identifies itself to providers with its user agent.
 - Active checks can appear in target logs and may result in blocking.
-
-## Responsible use
-
-Scan only systems you own or are explicitly authorized to assess. Public availability of data or services does not imply permission to probe them. Follow provider terms and applicable laws.
 
 ## Provider terms
 
